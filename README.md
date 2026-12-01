@@ -77,11 +77,11 @@
 
 ## 3. Conversation Guide phiên bản cuối (Đã cập nhật sau phỏng vấn)
 
-> **[LƯU Ý CHO NHÓM — Xóa khung này trước khi nộp]:** Dưới đây là bản Guide đã đồng bộ theo **Actor = Thành viên nhận việc**. Sau khi tổng hợp chia sẻ của cả nhóm ở Chặng 4, hãy chỉnh sửa trực tiếp các câu hỏi bên dưới và điền rõ phần **Nhật ký thay đổi (v1 → v2)** để đạt **Gate 4 (Reflection & Revision)**.
+> Bản v2 dưới đây đã sửa sau 3 buổi phỏng vấn thực hành. Những chỗ thay đổi được đánh dấu **[v2]** và giải thích ở mục 3.3.
 
 ### 3.1. Tiêu chí tuyển & Mở đầu
-* **Tiêu chí tuyển người:** Chúng tôi cần nói chuyện với người đã **tham gia ít nhất 2 cuộc họp nhóm online và trực tiếp nhận đầu việc về làm tiếp** trong vòng **14 ngày** gần đây.
-* **Recruitment check:** *"Trong 2 tuần vừa rồi, bạn có tham gia buổi họp online nào mà trong buổi đó bạn trực tiếp nhận ít nhất 1–2 đầu việc về tự triển khai không?"*
+* **Tiêu chí tuyển người:** Chúng tôi cần nói chuyện với người đã **tham gia ít nhất 2 cuộc họp nhóm online với vai trò thành viên (không phải người chủ trì/nhóm trưởng) và trực tiếp nhận đầu việc về làm tiếp** trong vòng **14 ngày** gần đây.
+* **Recruitment check [v2]:** *"Trong 2 tuần vừa rồi, bạn có họp nhóm online buổi nào mà bạn trực tiếp nhận ít nhất 1–2 đầu việc về làm không? Ở buổi đó bạn là người chia việc hay người nhận việc?"* → Nếu là người chia việc thì không phải actor của nhóm, cần đổi người.
 * **Xin phép ghi âm:** *"Trước khi bắt đầu, mình xin phép ghi âm lại buổi trò chuyện này để xem lại và bóc ghi chép phục vụ bài học hôm nay, không chia sẻ công khai. Bạn có đồng ý không?"*
 * **Lời mở đầu:** *"Cảm ơn bạn đã dành 15 phút. Bọn mình đang tìm hiểu cách mọi người xử lý và theo dõi các đầu việc nhận được từ các buổi họp online hàng ngày. Không có câu trả lời đúng hay sai, bạn cứ kể lại đúng những trải nghiệm gần đây của bạn nhé."*
 
@@ -90,47 +90,70 @@
 
 | # | Điều cần học (Big 3) | Câu hỏi chính (v2) |
 | :--- | :--- | :--- |
-| **1** | **Hành vi & Workaround thực tế** của thành viên nhận việc từ lúc họp đến lúc làm | *"Từ lúc được giao việc trong buổi họp đó cho đến khi bạn thực sự ngồi xuống bắt tay vào làm, bạn đã làm thế nào để nhớ và nắm rõ yêu cầu cũng như hạn chót của việc đó?"* |
-| **2** | **Hậu quả thực tế & Tần suất** khi quên/thiếu thông tin sau họp | *"Trong khoảng 1 tháng gần đây, kể mình nghe một lần cụ thể mà sau buổi họp bạn bị quên chi tiết, làm lệch ý hoặc sát hạn mới nhớ tới một đầu việc — lúc đó chuyện gì đã xảy ra và nó ảnh hưởng thế nào đến bạn/nhóm?"* |
-| **3** | *(Câu hỏi "đáng sợ")* **Phân tách nguyên nhân A (quên/thiếu ngữ cảnh) vs. B (quá tải/họp không chốt rõ)** | *"Ở những lần gần đây khi bạn đã ghi chú khá rõ hoặc nhóm đã có tóm tắt sau họp rồi, có lần nào bạn vẫn bị chậm hoặc gặp vướng khi làm đầu việc đó không? Lần gần nhất như vậy đã diễn ra thế nào?"* |
+| **1** | **Hành vi & Workaround thực tế** của thành viên nhận việc từ lúc họp đến lúc làm | *"Từ lúc được giao việc trong buổi họp đó cho đến khi bạn thực sự ngồi xuống bắt tay vào làm, bạn đã làm thế nào để nhớ và nắm rõ yêu cầu cũng như hạn chót của việc đó?"*<br>**[v2] Probe bắt buộc:** *"Lúc bắt tay vào làm, bạn có biết rõ kết quả cần trông như thế nào và phần nào là của bạn, phần nào của người khác không?"* |
+| **2** | **Hậu quả thực tế & Tần suất** khi quên/thiếu thông tin sau họp | *"Trong khoảng 1 tháng gần đây, kể mình nghe một lần cụ thể mà sau buổi họp bạn bị quên chi tiết, làm lệch ý hoặc sát hạn mới nhớ tới một đầu việc — lúc đó chuyện gì đã xảy ra và nó ảnh hưởng thế nào đến bạn/nhóm?"*<br>**[v2] Probe bắt buộc:** *"Lần gần nhất trước đó là khi nào?"* · *"Việc của bạn chậm thì ai phải chờ?"* |
+| **3** | *(Câu hỏi "đáng sợ")* **Phân tách nguyên nhân A (quên/thiếu ngữ cảnh) vs. B (quá tải/họp không chốt rõ/hiểu sai yêu cầu)** | **[v2]** *"Sau buổi họp đó, phần tóm tắt hoặc phân công việc nằm ở đâu? Lần gần nhất bạn mở lại nó là khi nào, và lúc đó bạn tìm gì trong đó?"*<br>→ Nếu có tóm tắt mà vẫn chậm/sai: *"Lúc đó cái gì khiến việc bị chậm — không nhớ, không hiểu yêu cầu, hay đang vướng việc khác?"* |
 
-* **Probe bank:** *"Lúc đó chuyện gì xảy ra tiếp theo?"* · *"Bạn đã làm gì để xử lý?"* · *"Vì sao bạn chọn cách đó?"* · *"Đoạn nào khiến bạn mất công hoặc khó chịu nhất?"* · *"Bạn đã thử cách nào khác chưa?"* · *"Việc đó kéo theo hậu quả gì?"* · *"Lần gần nhất trước đó là khi nào?"*
+* **Probe bank:** *"Lúc đó chuyện gì xảy ra tiếp theo?"* · *"Bạn đã làm gì để xử lý?"* · *"Vì sao bạn chọn cách đó?"* · *"Đoạn nào khiến bạn mất công hoặc khó chịu nhất?"* · *"Bạn đã thử cách nào khác chưa?"* · *"Việc đó kéo theo hậu quả gì?"* · *"Lần gần nhất trước đó là khi nào?"* · **[v2]** *"Bạn bắt đầu làm cách đó từ khi nào? Mỗi lần mất bao lâu? Bây giờ còn làm không?"* · **[v2]** khi user trả lời một từ (vd *"Nhớ nhầm."*): *"Bạn nhớ nhầm thành cái gì? Bạn nhận ra mình nhầm lúc nào?"*
+
+* **[v2] Câu cấm dùng** (đã xảy ra trong buổi thực hành): ~~"Nếu có một ứng dụng ghi chú đầy đủ cuộc họp thì có giải quyết được vấn đề của bạn không?"~~ · ~~"Nếu nhóm mình có sản phẩm cho bạn thử thì bạn có tin hướng giải quyết này không?"~~ · ~~"Nếu được cải thiện thì bạn muốn thay đổi gì?"~~
 
 ### 3.3. Nhật ký chỉnh sửa Conversation Guide (v1 → v2)
-* **[Nhóm điền sau Chặng 4 — ví dụ]:**
-  * **Thay đổi 1:** *(Đã sửa/thêm/bỏ câu nào? Vì sao — dựa trên lỗi cụ thể nào khi phỏng vấn?)*
-  * **Thay đổi 2:** *(...)*
+
+| # | Chỗ sửa | Lý do (bằng chứng từ buổi phỏng vấn) |
+| :--- | :--- | :--- |
+| 1 | **Tiêu chí tuyển + Recruitment check:** thêm điều kiện "vai trò thành viên, không phải nhóm trưởng" và hỏi thẳng "bạn là người chia việc hay nhận việc?" | Buổi của **Thắng**: người tham gia kể toàn bộ từ góc nhìn **nhóm trưởng** (tự ghi chép, nhắc việc, review cuối), nên dữ liệu không đúng actor. Câu check v1 chỉ hỏi "có nhận việc không" nên không lọc được. |
+| 2 | **Thêm danh sách "Câu cấm dùng"** | Buổi của **Tuấn**: hai câu giả định về "ứng dụng ghi chú" làm lộ solution. Người tham gia trả lời *"ý tưởng cũng hay nhưng mà mình sẽ trải nghiệm"*, loại câu trả lời không phải là bằng chứng. Buổi của Thắng có câu *"nếu được cải thiện thì bạn muốn thay đổi gì?"* nên chỉ thu về ý kiến. |
+| 3 | **Viết lại Q3:** từ câu giả định "những lần đã ghi chú/có tóm tắt rõ" sang hỏi **tóm tắt nằm ở đâu và lần gần nhất mở lại là khi nào** | Buổi của **Quốc**: nhóm *"tóm tắt đi tóm tắt lại mấy lần"* mà người tham gia vẫn nhớ nhầm. Buổi của **Tuấn**: người tham gia mở Sheet phân công mỗi ngày. Vậy thông tin thường đã có sẵn; điều cần học là **người nhận việc có mở lại không và lúc nào**. Q3 v1 cũng khiến người tham gia chỉ lặp lại câu chuyện cũ. |
+| 4 | **Probe Q1:** hỏi người tham gia có biết rõ "kết quả cần như thế nào" và "phần nào của mình" không | Thắng nghe được vấn đề là **hiểu sai yêu cầu, các phần không ăn khớp** (*"ý thức… không phải là vấn đề"*). Quốc nghe được chuyện **làm lẫn việc của người khác**. Cả hai cho thấy cần tách "quên việc" khỏi "không rõ phạm vi/yêu cầu". |
+| 5 | **Probe bắt buộc ở Q2:** "Lần gần nhất trước đó là khi nào?" và "ai phải chờ?" | Cả 3 buổi đều **không đo được tần suất** (Tuấn chỉ nghe được *"ít xảy ra"*). Hậu quả "đồng đội bị chặn" ở buổi Quốc là tín hiệu rất mạnh nhưng chỉ xuất hiện tình cờ. |
+| 6 | **Probe cho workaround và câu trả lời một từ** | Buổi Quốc: workaround mới (*ghi note vào Zalo → My Documents*) và câu trả lời *"Nhớ nhầm."* đều không được đào tiếp, nên không biết workaround tốn bao nhiêu công và có duy trì được không. |
+
+### 3.4. Tín hiệu ban đầu với Problem Hypothesis *(3 buổi thực hành, chưa phải kết luận)*
+* **Ủng hộ một phần A:** cả 2 người đúng actor (buổi Tuấn, buổi Quốc) đều **không ghi chép trong họp**, dựa vào trí nhớ, Sheet hoặc hỏi lại nhóm trưởng. Có hậu quả thật: bị trừ 2 điểm tiến độ, mất thêm 2 ngày, đồng đội bị chặn.
+* **Thách thức A:** barrier không phải là "không kịp ghi" mà là **"không có thói quen ghi"**. Tóm tắt **đã tồn tại** nhưng vẫn nhớ nhầm, nên giả định "chỉ cần gửi biên bản vào nhóm chat" là yếu.
+* **Tín hiệu cho B:** góc nhìn nhóm trưởng (buổi Thắng) cho thấy vấn đề là **hiểu sai yêu cầu và thiếu gắn kết giữa các phần**, không phải quên việc.
+* **Hướng điều chỉnh cho fieldwork thật:** thu hẹp A thành *"thành viên nhận việc nhầm phạm vi việc của mình so với người khác, dù thông tin đã có ở đâu đó"*, và kiểm tra song song nhánh "hiểu sai yêu cầu".
 
 ---
 
 ## 4. Practice Reflection
 
-### [Họ tên thành viên 1] — [Mã học viên 1]
+### Nguyễn Văn Quốc — 2A202603864
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   > [Điền câu hỏi và tóm tắt ngắn tình huống user đã kể]
+   > Câu Q2: *"Trong khoảng 1 tháng gần đây, kể mình nghe một lần cụ thể sau họp bạn quên chi tiết, làm lệch ý đã chốt, hoặc sát hạn mới nhớ ra việc?"*. Người tham gia kể được trọn một sự cố: nhớ nhầm nên làm trùng việc với bạn khác, quên hỏi lại, đến buổi họp thì thiếu phần việc, bị mentor cho 2 điểm tiến độ, mất thêm 2 ngày, và một đồng đội bị chặn. Story opener neo vào "Chủ nhật tuần trước" cũng giúp có bối cảnh rõ (Gate 3, nhóm 4 người, hạn 3 ngày).
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   > [Chỉ ra lỗi cụ thể: ví dụ lỡ hỏi câu đóng, ngắt lời, chưa đào sâu workaround/hậu quả...]
+   > (1) Khi user trả lời một từ *"Nhớ nhầm."*, mình chuyển câu luôn thay vì hỏi *"nhầm thành cái gì, phát hiện lúc nào?"*. (2) Không đào workaround mới (ghi note vào Zalo, gửi My Documents): bắt đầu từ khi nào, có duy trì không. (3) Không hỏi *"lần gần nhất trước đó"* nên không biết tần suất. (4) Bỏ lỡ tín hiệu *"làm lẫn cả việc của người khác"* và *"tóm tắt đi tóm tắt lại mấy lần"*: đáng lẽ phải hỏi tóm tắt nằm ở đâu, bạn có mở lại không. (5) Recruitment check mới xác nhận 1 buổi họp, chưa đủ 2 buổi.
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   > [Nêu rõ chỗ đã sửa ở mục 3.3 và lý do]
+   > Viết lại Q3 thành câu hỏi "tóm tắt nằm ở đâu, lần gần nhất bạn mở lại là khi nào" (thay đổi #3), vì buổi của mình cho thấy tóm tắt đã có mà vẫn nhớ nhầm. Thêm probe bắt buộc "lần gần nhất trước đó / ai phải chờ" (#5) và probe cho câu trả lời một từ (#6), từ chính những chỗ mình bỏ lỡ.
 
-### [Họ tên thành viên 2] — [Mã học viên 2]
+### Đào Hồng Thắng — 2A202604076
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   > [...]
+   > Câu hỏi về khó khăn khi làm việc theo cách đó (*"…trong quá trình làm việc thì mình có gặp khó khăn gì không?"*). Người tham gia kể ra vấn đề lớn nhất: thành viên **hiểu sai yêu cầu**, làm phần không liên quan, các phần không gắn kết, và nhóm trưởng phải **tự sửa lại rồi nộp lại**. Câu hỏi về theo dõi tiến độ cũng cho ra workaround thật: nhắn tin nhắc, *"hỏi bằng mồm"*, giục mọi người tới cuối ngày trước hạn.
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   > [...]
+   > (1) Không lọc vai trò ngay từ đầu, nên người tham gia kể từ góc nhìn **nhóm trưởng** thay vì thành viên nhận việc. (2) Câu chuyện chung chung (*"hồi còn làm…"*), mình chưa neo vào **một buổi họp cụ thể, ngày nào**. (3) Hỏi câu tương lai *"nếu được cải thiện thì bạn muốn thay đổi cái gì?"* nên nhận về ý kiến, không phải hành vi. (4) Một số câu hỏi dài, lặp ý, có lúc tóm tắt hộ user (*"tức là nguyên nhân của mình sẽ là tin tưởng mọi người…"*). (5) Chưa hỏi chi phí cụ thể của việc tự sửa lại (mất bao lâu, bao nhiêu lần).
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   > [...]
+   > Sửa tiêu chí tuyển và recruitment check để hỏi rõ "người chia việc hay nhận việc" (thay đổi #1), vì buổi của mình bị lệch actor. Thêm probe phân biệt "quên việc" với "không rõ yêu cầu/phạm vi" (#4), vì người tham gia nói *"ý thức… không phải là vấn đề"*, vấn đề là hiểu sai yêu cầu.
 
-*(Sao chép thêm khối trên cho các thành viên còn lại của nhóm).*
+### Nguyễn Văn Tuấn — 2A202604121
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+   > Câu hỏi khi được giao việc thì *"bắt tay làm luôn, ghi ra ứng dụng khác hay chỉ nhớ?"*. Người tham gia kể hành vi thật: chỉ nhớ, quên thì hỏi lại nhóm trưởng, và **mở Sheet phân công mỗi ngày** để theo dõi tiến độ. Câu hỏi về hậu quả cho ra sự cố nhóm bị chậm tiến độ ở buổi họp mentor.
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   > (1) **Làm lộ solution và hỏi ý kiến về tương lai**: *"nếu có một ứng dụng ghi chú đầy đủ… có chắc giải quyết được không?"* và *"nhóm mình có sản phẩm cho bạn thử thì bạn có tin tưởng…?"*, nên chỉ nhận được *"ý tưởng cũng hay nhưng mình sẽ trải nghiệm"*. (2) Câu hỏi gộp nhiều lựa chọn, gợi ý sẵn câu trả lời. (3) Khi nghe *"ít xảy ra"* và *"miss một việc nhỏ ảnh hưởng việc to hơn"*, mình chưa hỏi "lần gần nhất là khi nào, việc nhỏ đó là gì". (4) Sự cố chậm tiến độ trộn nhiều nguyên nhân (sai hướng triển khai, chưa kịp deadline), mình chưa tách ra được.
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+   > Thêm danh sách "Câu cấm dùng" (thay đổi #2) từ chính hai câu mình đã hỏi. Đóng góp vào việc viết lại Q3 (#3), vì người tham gia mở Sheet mỗi ngày, tức là thông tin phân công đã có; cần hỏi họ dùng nó lúc nào chứ không hỏi có cần biên bản không.
 
 ---
 
 ## 5. AI Support Log
 
-* **Ai đã dùng AI:** [Ghi tên/mã học viên đã sử dụng AI hỗ trợ]
+* **Ai đã dùng AI:** Nguyễn Văn Quốc (2A202603864) dùng trợ lý AI cho Chặng 1 và soạn câu hỏi phỏng vấn  và voice to script. Thắng và Tuấn dùng công cụ chuyển giọng nói thành chữ (sherpa-onnx, Gemini NotebookLM) để bóc transcript từ bản ghi.
 * **AI đã giúp gì:**
   * Hỗ trợ tách Solution Directive của Case 6 thành Capability trung tính, chuỗi Change, bảng Actor, Situation & Job, hai giả thuyết cạnh tranh (A vs. B) và Evidence Map ở Chặng 1.
-  * Hỗ trợ xây dựng cấu trúc Conversation Guide (Big 3, Story Opener, Probe Bank) và khung repo nộp bài Chặng 4.
+  * Hỗ trợ xây dựng cấu trúc Conversation Guide
 * **Điểm AI đề xuất chưa sát / hời hợt và nhóm đã tự sửa thế nào:**
   * Ban đầu AI gợi ý chọn Actor chính là **Team Lead / PM (Người chủ trì họp)**, tuy nhiên nhóm đánh giá **Thành viên nhận việc (Action Owner)** mới là người trực tiếp phải thay đổi hành vi (đọc biên bản, sửa việc, làm theo lời nhắc) nên nhóm đã chủ động chuyển Actor chính và yêu cầu viết lại toàn bộ giả thuyết, Evidence Map và Conversation Guide theo góc nhìn Thành viên nhận việc.
-  * [Nhóm bổ sung thêm các điểm thực tế đã tự chỉnh sửa sau khi thảo luận và phỏng vấn thật].
+  * **AI hời hợt ở barrier của Hypothesis A:** AI viết barrier là *"không thể vừa tập trung thảo luận vừa ghi chép"*. Phỏng vấn thực tế cho thấy người tham gia *"không phải không kịp mà là không có thói quen ghi lại"*, và tóm tắt đã có sẵn mà vẫn nhớ nhầm. Nhóm ghi nhận điểm này ở mục 3.4 và thu hẹp hướng giả thuyết cho fieldwork thật.
+  * **Guide v1 do AI soạn có Q3 dạng giả định** ("ở những lần đã ghi chú rõ…"), nên người tham gia chỉ lặp lại câu chuyện cũ. Nhóm viết lại thành câu hỏi về hành vi cụ thể (tóm tắt nằm ở đâu, lần gần nhất mở lại).
+  * **Transcript tự động có nhiều từ nghe sai** (vd "ví hub", "ship", "Tune"). Nhóm giữ nguyên, đánh dấu `(?)`, và chỉ trích dẫn những câu đã nghe lại để đối chiếu.
+  * **AI hỗ trợ soạn Interview Record và bản nháp Practice Reflection** từ transcript. Mỗi thành viên tự đọc lại và chỉnh phần reflection của mình theo trải nghiệm thật.
